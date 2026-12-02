@@ -51,5 +51,28 @@ Players start with 6 lives. Wrong answers reduce lives, and they must complete a
 - **Database Management System:** MySQL 8.2.0
 - **Other:** AJAX, JavaScript, HTML, CSS
 
-## Screenshot Illustration (Stored in the 'project_images' folder):
-Screenshots of the customized website interface will be added soon.
+## Screenshot Illustration
+
+## Project Screenshots
+
+### 1. Home Page
+![Home Page](img/project_images/Home_Page.webp)
+
+### 2. Login Page
+![Login Page](img/project_images/Login_Page.webp)
+
+### 3. Sign Up Page
+![Sign Up Page](img/project_images/Signup_Page.webp)
+
+### 4. Game - Level 1
+![Game Level 1](img/project_images/Game_Level_1.webp)
+
+### 5. Level Completion
+![Level Completion](img/project_images/Game_Level_2_Success.webp)
+
+### 6. Wrong Answer
+![Wrong Answer](img/project_images/Game_Wrong_Answer.webp)
+
+### 7. About Page
+![About Page](img/project_images/About_Page.webp)
+
